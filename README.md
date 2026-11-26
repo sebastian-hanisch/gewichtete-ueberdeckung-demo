@@ -1,7 +1,6 @@
 # Set Partitioning: was eine gute Schranke wert ist – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-gewichtete-ueberdeckung-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-gewichtete-ueberdeckung-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Die Grundlage ist [algorithmus-x-demo](https://github.com/sebastian-hanisch/algorithmus-x-demo) (Algorithmus X, Wahlregel „kürzeste Liste“), davor steht [item-wahl-demo](https://github.com/sebastian-hanisch/item-wahl-demo) (welches Item zuerst?). Hier fällt eine Annahme: Nicht mehr jede Lösung ist gleich viel wert. **Jede Option hat Kosten, gesucht ist die billigste exakte Überdeckung**, und ein Zweig endet zusätzlich, sobald eine **untere Schranke** zeigt, dass er nichts Billigeres mehr enthält. Die Wahlregel des Items bleibt die Standardregel (kürzeste Liste, Gleichstand kleinste Nummer).
 
